@@ -1,2 +1,2 @@
 # Crap_Age_Prediction
-[Caggle] 게 나이 예측
+[Kaggle] 게 나이 예측
