@@ -9,8 +9,11 @@ EDA를 통해 변수 분포/관계를 분석하고, 피처 엔지니어링과 �
 - **Task**: Regression (Age prediction)
 - **Metric**: MAE (Mean Absolute Error)
 - **Best Model**: XGBoost
-- **Best Score**: **MAE = 1.316** *(validation 기준)*  
+- **Best Score (Kaggle)**: 1.28412 (1st)
+- **Validation MAE**: 1.316
 - **Team**: 개인 프로젝트 (1인)
+
+<img width="1226" height="814" alt="image" src="https://github.com/user-attachments/assets/c4a4ade5-7676-411c-9c02-c0b5e290163f" />
 
 > ※ Kaggle test 데이터는 Age(label)가 제공되지 않으며, 제출용으로 사용됩니다.
 
@@ -64,16 +67,12 @@ EDA를 통해 변수 분포/관계를 분석하고, 피처 엔지니어링과 �
 ---
 
 ## 🔗 Links
-- GitHub Repo: https://github.com/multiful/Crap_Age_Prediction
-
+- GitHub Repo: https://github.com/multiful/Crab_Age_Prediction
+- Kaggle Competition : https://www.kaggle.com/competitions/2024-4-big-data-analytics-certification-kr/leaderboard
 ---
 
 ## Review (What I learned)
 - 피처 엔지니어링과 변환을 반복 실험하며 MAE를 낮추는 과정에서,
   전처리 파이프라인 설계와 실험 기록의 중요성을 체감했습니다.
 - 단일 성능뿐 아니라, 학습 과정의 **안정성/일관성**까지 고려해 최종 모델을 선택했습니다.
-
-Score = 1.28412 (1st)
-
-<img width="1226" height="814" alt="image" src="https://github.com/user-attachments/assets/c4a4ade5-7676-411c-9c02-c0b5e290163f" />
 
