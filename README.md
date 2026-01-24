@@ -65,7 +65,6 @@ EDA를 통해 변수 분포/관계를 분석하고, 피처 엔지니어링과 �
 
 ## 🔗 Links
 - GitHub Repo: https://github.com/multiful/Crap_Age_Prediction
-- Report / Notion: 
 
 ---
 
