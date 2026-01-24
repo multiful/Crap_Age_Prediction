@@ -1,4 +1,4 @@
-# Crab Age Prediction (Kaggle Regression)
+# Crab_Age_Prediction (Kaggle Regression)
 
 주어진 생물학적 특성(Length, Weight 등)을 바탕으로 **게의 나이(Age)** 를 예측하는 회귀(Regression) 프로젝트입니다.  
 EDA를 통해 변수 분포/관계를 분석하고, 피처 엔지니어링과 모델 비교를 통해 **MAE를 최소화**하는 모델을 선정했습니다.
